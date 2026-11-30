@@ -14,16 +14,20 @@ export default function QuickLinks() {
     <div className={styles.quickLinks}>
       <ul>
 	<QuickLink
+	  text="pin.jaysa.net"
+	  url="https://pin.jaysa.net"
+	/>
+	<QuickLink
+	  text="minecraft.jaysa.net"
+	  url="https://blog.jaysa.net/2026/11/16/turlockmc/"
+	/>
+	<QuickLink
 	  text="chat.jaysa.net"
 	  url="https://chat.jaysa.net"
 	/>
 	<QuickLink
 	  text="rss.jaysa.net"
 	  url="https://rss.jaysa.net"
-	/>
-	<QuickLink
-	  text="minecraft.jaysa.net"
-	  url="https://blog.jaysa.net/2026/11/16/turlockmc/"
 	/>
       </ul>
     </div>

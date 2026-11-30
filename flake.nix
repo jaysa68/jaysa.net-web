@@ -17,5 +17,12 @@
           cp -r out $out
         '';
       };
+      devShells.x86_64-linux.default = pkgs.mkShell {
+        packages = [ pkgs.nodejs ];
+        shellHook = ''
+          cd jaysa.net
+          npm run dev > .dev.log 2>&1 &
+        '';
+      };
     };
 }
