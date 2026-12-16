@@ -219,6 +219,11 @@ export default function FriendsList() {
       image="/88x31/kati.gif"
       url="https://solilokii.neocities.org"
     />
+    <FriendBadge 
+      name="dkessler"
+      image="/88x31/dkessler.png"
+      url="https://rovingsign.net"
+    />
     </>
   )
 }
