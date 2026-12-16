@@ -229,6 +229,11 @@ export default function FriendsList() {
       image="/88x31/dkessler.png"
       url="https://rovingsign.net"
     />
+    <FriendBadge 
+      name="mdcha"
+      image="/88x31/mdcha.png"
+      url="https://apt.mdcha.sh"
+    />
     </>
   )
 }
