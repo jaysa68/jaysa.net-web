@@ -220,6 +220,11 @@ export default function FriendsList() {
       url="https://solilokii.neocities.org"
     />
     <FriendBadge 
+      name="reverea"
+      image="/88x31/vera.png"
+      url="https://reverea.dev/"
+    />
+    <FriendBadge 
       name="dkessler"
       image="/88x31/dkessler.png"
       url="https://rovingsign.net"
